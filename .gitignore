@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Konfigurasi lokal
+.env
+.vscode/
+.streamlit/secrets.toml
+
+# Folder otomatis editor
+.github/modernize/
+
+# Dataset dan log
+data/
+logs/
+
+# Artefak pelatihan
+artifacts/
+
+# Backup model
+models_backup/
+models/*_backup_*/
+
+# File model dan hasil pelatihan
+*.joblib
+*.pkl
+*.npz
+*.npy
+
+# Hasil evaluasi yang mengandung data ulasan
+results/koreksi_digunakan_v2.csv
+results/prediksi_uji_v1_v2.csv

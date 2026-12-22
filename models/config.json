@@ -1,0 +1,10 @@
+{
+  "model_terbaik": "Linear SVM",
+  "dasar_pemilihan": "Macro-F1 validasi",
+  "seed": 42,
+  "labels": [
+    "negatif",
+    "netral",
+    "positif"
+  ]
+}
