@@ -1,0 +1,9 @@
+id,waktu,versi_model,input_anonim,teks_bersih,status,prediksi,keyakinan,waktu_respons_ms,umpan_balik,koreksi_label,catatan
+bb51374996,2026-12-22T19:53:53,v1,"Aplikasinya sangat membantu, absen dan kuis jadi lebih mudah",aplikasi sangat membantu absen kuis jadi lebih mudah,ok,positif,0.7501,14.798,salah,positif,
+10ebeeac83,2026-12-22T19:58:01,v1,"Tidak buruk sih, lumayan membantu buat kuliah",tidak_buruk lumayan membantu buat kuliah,ok,netral,0.4178,23.105,salah,positif,
+bb0570d49e,2026-12-22T20:02:19,v1,"Gabisa login dari kemarin, notif juga telat terus, tolong diperbaiki min",tidak_bisa login kemarin notif juga telat terus tolong diperbaiki min,ok,negatif,0.8932,16.453,,,
+26fb8afc40,2026-12-22T20:03:13,v1,"Aplikasinya sangat membantu, absen dan kuis jadi lebih mudah",aplikasi sangat membantu absen kuis jadi lebih mudah,ok,positif,0.7501,2.693,,,
+7338e1ef4e,2026-12-22T20:04:12,v1,"Tidak buruk sih, lumayan membantu buat kuliah",tidak_buruk lumayan membantu buat kuliah,ok,netral,0.4178,2.487,,,
+db98f73f06,2026-12-22T20:15:56,v2,"Aplikasinya sangat membantu, absen dan kuis jadi lebih mudah",aplikasi sangat membantu absen kuis jadi lebih mudah,ok,positif,0.7506,26.994,,,
+c551cc112b,2026-12-22T20:16:31,v2,"Gabisa login dari kemarin, notif juga telat terus, tolong diperbaiki min",tidak_bisa login kemarin notif juga telat terus tolong diperbaiki min,ok,negatif,0.8925,3.166,,,
+0e1cec1cd7,2026-12-22T20:17:06,v2,"Tidak buruk sih, lumayan membantu buat kuliah",tidak_buruk lumayan membantu buat kuliah,ok,positif,0.5992,3.41,,,

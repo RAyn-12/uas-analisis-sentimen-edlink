@@ -1,0 +1,18 @@
+{
+  "ngram_range": [
+    1,
+    2
+  ],
+  "min_df": 2,
+  "max_df": 0.95,
+  "sublinear_tf": true,
+  "token_pattern": "(?u)\\b\\w+\\b",
+  "lowercase": false,
+  "negation_join": true,
+  "label_map": {
+    "negatif": 0,
+    "netral": 1,
+    "positif": 2
+  },
+  "seed": 42
+}

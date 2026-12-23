@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "python": "3.12.10",
+  "label_source": "manual",
+  "n_total": 447,
+  "split_counts": {
+    "train": 310,
+    "val": 69,
+    "test": 68
+  },
+  "files": {
+    "artifacts\\before_after_examples.csv": "2767b4e33713",
+    "artifacts\\label_manual_vs_rating.csv": "feb3fb4dda1c",
+    "artifacts\\manifest.json": "19731c4b0be5",
+    "artifacts\\split_indices.json": "de0178da4927",
+    "artifacts\\tfidf_params.json": "1aed33b3ae3d",
+    "artifacts\\tfidf_vectorizer.pkl": "1a1a5733be24",
+    "artifacts\\vocabulary.json": "40ac1552d992",
+    "artifacts\\X_test.npz": "ef8b1eb78c9a",
+    "artifacts\\X_train.npz": "c770cef5592b",
+    "artifacts\\X_val.npz": "b8126295da72",
+    "artifacts\\y_test.npy": "188af13447d1",
+    "artifacts\\y_train.npy": "8d3734f7ac25",
+    "artifacts\\y_val.npy": "60e6d1d68cf1",
+    "data\\clean.csv": "d77a68014c22",
+    "data\\annotation_sample.csv": "648c2adaef9e",
+    "data\\raw_reviews.csv": "ca019c486c5c"
+  }
+}
