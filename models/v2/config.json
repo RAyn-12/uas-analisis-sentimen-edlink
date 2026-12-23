@@ -1,51 +1,54 @@
 {
-    "versi_model": "v2",
-    "model_terpilih": "Linear SVM (pembanding)",
-    "alasan_pemilihan": "macro-F1 tertinggi di validation (seri: C lebih kecil)",
-    "hyperparameter": {
-        "Logistic Regression (baseline)": {
-            "C": 10.0,
-            "val_macro_f1": 0.8378
-        },
-        "Linear SVM (pembanding)": {
-            "C": 1.0,
-            "val_macro_f1": 0.8398
-        }
+  "versi_model": "v2",
+  "model_terpilih": "Linear SVM",
+  "alasan_pemilihan": "macro-F1 validasi tertinggi di antara model tanpa pembobotan kelas (step3_train_model.py)",
+  "hyperparameter": {
+    "Logistic Regression": {
+      "C": 1.0,
+      "class_weight": null,
+      "val_macro_f1": 0.5185
     },
-    "seed": 42,
-    "tfidf": {
-        "ngram_range": [
-            1,
-            2
-        ],
-        "min_df": 2,
-        "max_df": 0.95,
-        "sublinear_tf": true,
-        "token_pattern": "(?u)\\b\\w+\\b",
-        "lowercase": false
-    },
-    "preprocessing": {
-        "fungsi": "nlp_utils.preprocess",
-        "negation_join": true,
-        "catatan": "anonimisasi (nlp_utils.anonymize) lalu preprocess; vectorizer TIDAK di-fit ulang"
-    },
-    "data": {
-        "train": 310,
-        "val": 69,
-        "test": 68
-    },
-    "lingkungan": {
-        "python": "3.12.3",
-        "scikit-learn": "1.7.2",
-        "numpy": "2.5.4",
-        "scipy": "1.18.1",
-        "pandas": "3.0.6",
-        "joblib": "1.6.0"
-    },
-    "model_terbaik": "LinearSVC",
-    "jumlah_data_latih_awal": 310,
-    "jumlah_koreksi": 1,
-    "jumlah_data_latih_v2": 311,
-    "tanggal_retrain": "2026-12-22T19:59:43",
-    "metode_retrain": "Pelatihan ulang menggunakan matriks data latih awal dan koreksi pengguna dengan vectorizer TF-IDF V1 yang tetap."
+    "Linear SVM": {
+      "C": 1.0,
+      "class_weight": null,
+      "val_macro_f1": 0.8109
+    }
+  },
+  "seed": 42,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "lowercase": false
+  },
+  "preprocessing": {
+    "fungsi": "nlp_utils.preprocess",
+    "negation_join": true,
+    "catatan": "anonimisasi (nlp_utils.anonymize) lalu preprocess; vectorizer TIDAK di-fit ulang"
+  },
+  "data": {
+    "train": 310,
+    "val": 69,
+    "test": 68
+  },
+  "lingkungan": {
+    "python": "3.12.3",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "joblib": "1.6.0"
+  },
+  "model_terbaik": "LinearSVC",
+  "jumlah_data_latih_awal": 310,
+  "jumlah_koreksi": 1,
+  "jumlah_data_latih_v2": 311,
+  "tanggal_retrain": "2026-12-22T19:59:43",
+  "metode_retrain": "Pelatihan ulang menggunakan matriks data latih awal dan koreksi pengguna dengan vectorizer TF-IDF V1 yang tetap.",
+  "berkas_model": "model_terbaik.pkl"
 }

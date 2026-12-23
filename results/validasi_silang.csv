@@ -1,0 +1,5 @@
+model,macro_f1_rata,macro_f1_sd,recall_netral_rata
+Logistic Regression,0.4923,0.0465,0.0
+Logistic Regression balanced (C=10),0.7056,0.114,0.3556
+Linear SVM (dipakai),0.623,0.1097,0.1556
+Linear SVM balanced (C=1),0.6999,0.1149,0.2889
