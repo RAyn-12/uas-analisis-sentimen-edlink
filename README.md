@@ -1,3 +1,4 @@
+**------------------------------UTS------------------------------**
 # Analisis Sentimen Ulasan Edlink di Google Play Store (TF-IDF)
 
 Project UTS Pemrosesan Bahasa Alami (MKP04), UHN I Gusti Bagus Sugriwa Denpasar.
@@ -39,3 +40,32 @@ Bantuan AI (Claude, Anthropic): penulisan kode, usulan label awal, dan draf lapo
 Verifikasi penulis dijelaskan di laporan (bagian 4.5 dan 12).
 
 Catatan: `tfidf_vectorizer.pkl` adalah file pickle, hanya buka dari sumber yang dipercaya.
+
+**------------------------------UAS------------------------------**
+# Analisis Sentimen Ulasan Edlink (Project UAS NLP, MKP04)
+
+I Made Raynaldo Darmayuda (2313231024), IF23A. Lanjutan UTS: klasifikasi ulasan Google Play menjadi negatif, netral, positif dengan TF-IDF dan Linear SVM.
+
+## Menjalankan aplikasi (tanpa latih ulang)
+```
+pip install -r requirements.txt
+python -m streamlit run app_online.py
+```
+Pilih model V1 atau V2 di sidebar. Contoh: "gabisa login dari kemarin, notif juga telat terus" menghasilkan negatif. Input kosong ditolak.
+
+## Berkas
+- `nlp_utils.py`: preprocessing
+- `scrape_edlink.py`, `step1_*`, `step2_*`, `step3_train_model.py`: pipeline offline
+- `app_online.py`, `service.py`: pipeline online, log, umpan balik
+- `retrain_with_feedback.py`: membuat V2 dari koreksi pengguna
+- `bandingkan_v1_v2.py`: evaluasi V1 dan V2
+- `models/v1`, `models/v2`: model, TF-IDF, pemetaan label, konfigurasi
+- `artifacts/`: matriks TF-IDF dan label; `results/`: hasil evaluasi; `logs/`: log demo
+
+## Versi model
+- V1: hasil step3. Macro-F1 data uji 0,6953.
+- V2: V1 + 1 koreksi pengguna (311 data latih). Macro-F1 data uji 0,6953 (tidak berubah). Kalimat koreksi termasuk data latih V2.
+
+## Sumber, lisensi, bantuan AI
+Data: ulasan publik Edlink (id.co.sevima.edlink), untuk tujuan akademik. Model dilatih sendiri dari data tersebut dengan scikit-learn (BSD-3-Clause).
+Bantuan AI (Claude): penulisan kode, seluruh label sentimen (belum ditinjau manual), dan draf laporan.
